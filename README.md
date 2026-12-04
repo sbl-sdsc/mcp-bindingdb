@@ -18,17 +18,20 @@ analytics, and saving the work as a transcript or a reproducible, rerunnable Jup
 
 1. **Download** [mcp-bindingdb.mcpb](https://github.com/sbl-sdsc/mcp-bindingdb/releases/latest/download/mcp-bindingdb.mcpb)
    (about 4 MB).
-2. **Install it:** double-click the file. The first start takes about 2 minutes: Claude Desktop installs the
-   Python packages the server needs, and the server then downloads the BindingDB database (see **First Chat**
-   below).
-3. **Allow the mcp-bindingdb tools:** wait about 2 minutes until the server has started; before then its
-   tools show as unavailable and their permissions cannot be set. Then select **Plugins** in the left sidebar.
-   Click **mcp-bindingdb**, then **Configure** (top right). Select **Always allow** for all tools (there are several sections).
-4. **Enable mcp-bindingdb in a chat:** in a new chat, click the **+** button and enable **mcp-bindingdb**.
-5. **Ask a question** in that chat, e.g. "Look up imatinib in BindingDB."
-6. **Optional, to run Jupyter notebooks:** install [uv](https://docs.astral.sh/uv/getting-started/installation/).
+2. **Install it:** double-click the file. Claude Desktop shows the mcp-bindingdb page with an **Uninstall**
+   button (top right) and a **Configure** button (bottom right). Leave this page open.
+3. **Wait about 2 minutes** before going on: Claude Desktop installs the Python packages the server needs, and
+   the server then starts and downloads the BindingDB database (see **First Chat** below). Until the server
+   has started, its tools show as unavailable and their permissions cannot be set.
+4. **Allow the mcp-bindingdb tools:** click **Configure** (bottom right of the mcp-bindingdb page). Under
+   **Tool permissions**, select **Always allow** for every section, e.g. **Interactive tools**. There are
+   several sections: scroll all the way down to the end of the page and set each one. (If you closed the
+   page: select **Plugins** in the left sidebar, click **mcp-bindingdb**, then **Settings**.)
+5. **Enable mcp-bindingdb in a chat:** in a new chat, click the **+** button and enable **mcp-bindingdb**.
+6. **Ask a question** in that chat, e.g. "Look up imatinib in BindingDB."
+7. **Optional, to run Jupyter notebooks:** install [uv](https://docs.astral.sh/uv/getting-started/installation/).
    The notebooks the server writes (see [Jupyter notebooks](#jupyter-notebooks)) run with uv.
-   On macOS or Linux, in a terminal (or with Homebrew: `brew install uv`):
+   On macOS or Linux, in a terminal:
 
    ```bash
    curl -LsSf https://astral.sh/uv/install.sh | sh
@@ -121,7 +124,7 @@ any computer: the notebook `imatinib-analogues.ipynb` and an HTML copy to read i
 needs), the recorded results (`data/`), the figures (`figures/`), any longer code Claude wrote as `.py`
 files, and a `README.md`. Keep the folder together.
 
-**Run.** You need only [uv](https://docs.astral.sh/uv/), not mcp-bindingdb (to install uv, see step 6 of
+**Run.** You need only [uv](https://docs.astral.sh/uv/), not mcp-bindingdb (to install uv, see step 7 of
 [Quick install](#quick-install-claude-desktop-bundle)). Claude's reply gives the command
 with your paths filled in:
 
