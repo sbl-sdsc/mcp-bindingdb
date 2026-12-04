@@ -25,11 +25,15 @@ analytics, and saving the work as a transcript or a reproducible, rerunnable Jup
    has started, its tools show as unavailable and their permissions cannot be set.
 4. **Allow the mcp-bindingdb tools:** click **Configure** (bottom right of the mcp-bindingdb page). Under
    **Tool permissions**, select **Always allow** for every section, e.g. **Interactive tools**. There are
-   several sections: scroll all the way down to the end of the page and set each one. (If you closed the
-   page: select **Plugins** in the left sidebar, click **mcp-bindingdb**, then **Settings**.)
-5. **Enable mcp-bindingdb in a chat:** in a new chat, click the **+** button and enable **mcp-bindingdb**.
-6. **Ask a question** in that chat, e.g. "Look up imatinib in BindingDB."
-7. **Optional, to run Jupyter notebooks:** install [uv](https://docs.astral.sh/uv/getting-started/installation/).
+   several sections: scroll all the way down to the end of the page and set each one. If the page says
+   "Unable to connect to extension server.", the server has not started yet: wait until the message
+   disappears, then set the permissions. (If you closed the page: select **Plugins** in the left sidebar,
+   click **mcp-bindingdb**, then **Settings**.)
+5. **Restart Claude Desktop:** quit it completely (⌘Q on macOS; on Windows, quit it from the system tray)
+   and open it again. Closing the window is not enough.
+6. **Enable mcp-bindingdb in a chat:** in a new chat, click the **+** button and enable **mcp-bindingdb**.
+7. **Ask a question** in that chat, e.g. "Look up imatinib in BindingDB."
+8. **Optional, to run Jupyter notebooks:** install [uv](https://docs.astral.sh/uv/getting-started/installation/).
    The notebooks the server writes (see [Jupyter notebooks](#jupyter-notebooks)) run with uv.
    On macOS or Linux, in a terminal:
 
@@ -124,7 +128,7 @@ any computer: the notebook `imatinib-analogues.ipynb` and an HTML copy to read i
 needs), the recorded results (`data/`), the figures (`figures/`), any longer code Claude wrote as `.py`
 files, and a `README.md`. Keep the folder together.
 
-**Run.** You need only [uv](https://docs.astral.sh/uv/), not mcp-bindingdb (to install uv, see step 7 of
+**Run.** You need only [uv](https://docs.astral.sh/uv/), not mcp-bindingdb (to install uv, see step 8 of
 [Quick install](#quick-install-claude-desktop-bundle)). Claude's reply gives the command
 with your paths filled in:
 
